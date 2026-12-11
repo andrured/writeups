@@ -1,0 +1,8 @@
+#!/bin/sh
+# Bloquea el commit si el content gate encuentra flags, hashes, secretos o contenido activo.
+# Actívalo una vez con:  git config core.hooksPath .githooks
+node scripts/content-gate.mjs || {
+  echo ""
+  echo "content-gate: commit bloqueado. Corrige los ERROR de arriba y vuelve a intentar."
+  exit 1
+}
