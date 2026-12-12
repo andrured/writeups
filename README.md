@@ -18,7 +18,7 @@ Offensive security documentation: Active Directory, web and infrastructure. Ever
 
 | Certification | Issuer | What I demonstrated |
 |---|---|---|
-| | | |
+| [Certified AD Red Team Specialist (AD-RTS)](certs/ad-rts/README.md) | CyberWarFare Labs | AD attack chain end to end: recon, web and identity initial access, privilege escalation, AD CS abuse, lateral movement, with detection and hardening |
 
 ---
 
